@@ -2,10 +2,10 @@
 
 ## Iteration 1
 
-1. Polls app displays a page showing a list of current poll questions; that is, questions whose publication date is not in the future.
+1. Web app displays a page showing a list of current poll questions; that is, questions whose publication date is not in the future.
 2. Visitor can select a poll question and see a list of choices.
 3. Poll question has a starting date (called publication date) that is the first date the question is shown on the web.
-4. Any visitor can submit a vote for a choice on a poll question.
+4. Any visitor can submit a vote for a choice on a current poll question.
 5, Visitor can view the results of voting for a poll question.
 6. Poll questions are created using the admin interface (polls app doesn't provide a UI for this yet).
  
