@@ -1,3 +1,3 @@
 # KU Polls
 
-[[KU Polls Features]]
+[Features | [KU Polls Features]]
