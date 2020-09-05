@@ -1,3 +1,3 @@
 # KU Polls
 
-[[Features | Features]]
+[[Development Plan | Development Plan]] with features to add in each iteration.
