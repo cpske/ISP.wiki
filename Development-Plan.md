@@ -1,4 +1,4 @@
-# Features for KU Polls
+# Development Plan and Features for KU Polls
 
 ## Iteration 1
 
